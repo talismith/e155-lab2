@@ -1,0 +1,108 @@
+00> - Setting timeMultiplex7Seg as the top-level module. To specify the top-level module explicitly, go to View->Set Views->Hierarchy or Project->Active Implementation->Set Top-Level Unit.
+INFO <35921504> - The default VHDL library search path is now "C:/Users/natasmith/Desktop/lab2_TS/lab2_ai/impl_1". VHDL-1504
+Top module language type = Verilog.
+Top module name (Verilog, mixed language): timeMultiplex7Seg
+INFO <35901018> - c:/users/natasmith/desktop/lab2_ts/lab2_ai/source/impl_1/top.sv(1): compiling module timeMultiplex7Seg. VERI-1018
+INFO <35901018> - c:/users/natasmith/desktop/lab2_ts/lab2_ai/source/impl_1/top.sv(54): compiling module determineHex. VERI-1018
+WARNING <35901209> - c:/users/natasmith/desktop/lab2_ts/lab2_ai/source/impl_1/top.sv(31): expression size 32 truncated to fit in target size 16. VERI-1209
+WARNING <35901899> - c:/users/natasmith/desktop/lab2_ts/lab2_ai/source/impl_1/top.sv(49): behavior inside always_comb block does not represent combinational logic. VERI-1899
+[Parameter Setting Section Start]
+
+[Parameter Setting Section End]
+
+
+
+Combinational loop due to latch found: 1
+
+	Instance seg1[5] 
+
+	Net seg1_c_5 
+
+Combinational loop due to latch found: 2
+
+	Instance seg1[4] 
+
+	Net seg1_c_4 
+
+Combinational loop due to latch found: 3
+
+	Instance seg1[3] 
+
+	Net seg1_c_3 
+
+Combinational loop due to latch found: 4
+
+	Instance seg1[2] 
+
+	Net seg1_c_2 
+
+Combinational loop due to latch found: 5
+
+	Instance seg1[1] 
+
+	Net seg1_c_1 
+
+Combinational loop due to latch found: 6
+
+	Instance seg1[0] 
+
+	Net seg1_c_0 
+
+Combinational loop due to latch found: 7
+
+	Instance seg2[6] 
+
+	Net seg2_c_6 
+
+Combinational loop due to latch found: 8
+
+	Instance seg2[5] 
+
+	Net seg2_c_5 
+
+Combinational loop due to latch found: 9
+
+	Instance seg2[4] 
+
+	Net seg2_c_4 
+
+Combinational loop due to latch found: 10
+
+	Instance seg2[3] 
+
+	Net seg2_c_3 
+
+Combinational loop due to latch found: 11
+
+	Instance seg2[2] 
+
+	Net seg2_c_2 
+
+Combinational loop due to latch found: 12
+
+	Instance seg2[1] 
+
+	Net seg2_c_1 
+
+Combinational loop due to latch found: 13
+
+	Instance seg2[0] 
+
+	Net seg2_c_0 
+
+Combinational loop due to latch found: 14
+
+	Instance seg1[6] 
+
+	Net seg1_c_6 
+
+WARNING <35001714> - Net seg1_c_6 has following drivers :
+	 instance seg1_c_6_I_0
+
+	 instance seg1[6]
+
+
+
+ERROR <35931000> - c:/users/natasmith/desktop/lab2_ts/lab2_ai/source/impl_1/top.sv(49): net seg1_c_6 is constantly driven from multiple places at instance seg1[6], on port q. VDB-1000
+
+child process exited abnormally

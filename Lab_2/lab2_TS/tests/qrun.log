@@ -1,0 +1,189 @@
+# *** Summary *********************************************
+#     qrun: Errors:   0, Warnings:   0
+#     vlog: Errors:   0, Warnings:   0
+#     vopt: Errors:   0, Warnings:   2
+#   Totals: Errors:   0, Warnings:   2
+# vsim -L work -L pmi_work -L ovi_ice40up -lib qrun.out/work -wlf vsim.wlf -gui -do "view wave" -do "add wave /*" -do "run 100 ns" -statslog qrun.out/stats_log qrun_opt -suppress vsim-7033,vsim-8630,3009,3389 -appendlog -l qrun.log 
+# Start time: 22:55:32 on Sep 07,2025
+# Loading sv_std.std
+# Loading work.testbench_top(fast)
+# Loading work.top(fast)
+# Loading ovi_ice40up.HSOSC(fast)
+# Loading work.selectDisplay(fast)
+# Loading work.switchSum(fast)
+# Loading work.sevenSegment(fast)
+# view wave
+# .main_pane.wave.interior.cs.body.pw.wf
+# add wave /*
+# run 100 ns
+run 40000000
+# ** Error: Error: s: 00001111,  output seg = 1000000 (0001110 expected)
+#    Time: 6000022 ps  Scope: testbench_top File: C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv Line: 33
+# led: 01111 (01111 expected)
+# enables: 0 1 (1 0 expected)
+# ** Error: Error: s: 11110000,  output seg = 0001110 (1000000 expected)
+#    Time: 14000022 ps  Scope: testbench_top File: C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv Line: 51
+# led: 01111 (01111 expected)
+# enables: 0 1 (1 0 expected)
+# ** Error: Error: s: 10010110,  output seg = 0010000 (0000010 expected)
+#    Time: 22000022 ps  Scope: testbench_top File: C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv Line: 69
+# led: 01111 (01111 expected)
+# enables: 0 1 (1 0 expected)
+# ** Error: Error: s: 10100001,  output seg = 0001000 (1111001 expected)
+#    Time: 30000022 ps  Scope: testbench_top File: C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv Line: 87
+# led: 01011 (01011 expected)
+# enables: 0 1 (1 0 expected)
+#          8 tests completed with          4 errors
+# ** Note: $stop    : C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv(94)
+#    Time: 32000022 ps  Iteration: 0  Instance: /testbench_top
+# Break in Module testbench_top at C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv line 94
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.testbench_top(fast)
+# Loading work.top(fast)
+# Loading ovi_ice40up.HSOSC(fast)
+# Loading work.selectDisplay(fast)
+# Loading work.switchSum(fast)
+# Loading work.sevenSegment(fast)
+run 40000000
+# ** Error: Error: s: 00001111,  output seg = 1000000 (0001110 expected)
+#    Time: 6000022 ps  Scope: testbench_top File: C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv Line: 33
+# led: 01111 (01111 expected)
+# enables: 0 1 (1 0 expected)
+# ** Error: Error: s: 11110000,  output seg = 0001110 (1000000 expected)
+#    Time: 14000022 ps  Scope: testbench_top File: C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv Line: 51
+# led: 01111 (01111 expected)
+# enables: 0 1 (1 0 expected)
+# ** Error: Error: s: 10010110,  output seg = 0010000 (0000010 expected)
+#    Time: 22000022 ps  Scope: testbench_top File: C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv Line: 69
+# led: 01111 (01111 expected)
+# enables: 0 1 (1 0 expected)
+# ** Error: Error: s: 10100001,  output seg = 0001000 (1111001 expected)
+#    Time: 30000022 ps  Scope: testbench_top File: C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv Line: 87
+# led: 01011 (01011 expected)
+# enables: 0 1 (1 0 expected)
+#          8 tests completed with          4 errors
+# ** Note: $stop    : C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv(94)
+#    Time: 32000022 ps  Iteration: 0  Instance: /testbench_top
+# Break in Module testbench_top at C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv line 94
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.testbench_top(fast)
+# Loading work.top(fast)
+# Loading ovi_ice40up.HSOSC(fast)
+# Loading work.selectDisplay(fast)
+# Loading work.switchSum(fast)
+# Loading work.sevenSegment(fast)
+restart -f
+# Loading work.testbench_top(fast)
+# Loading work.top(fast)
+# Loading ovi_ice40up.HSOSC(fast)
+# Loading work.selectDisplay(fast)
+# Loading work.switchSum(fast)
+# Loading work.sevenSegment(fast)
+run 40000000
+# ** Error: Error: s: 00001111,  output seg = 1000000 (0001110 expected)
+#    Time: 6000022 ps  Scope: testbench_top File: C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv Line: 33
+# led: 01111 (01111 expected)
+# enables: 0 1 (1 0 expected)
+# ** Error: Error: s: 11110000,  output seg = 0001110 (1000000 expected)
+#    Time: 14000022 ps  Scope: testbench_top File: C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv Line: 51
+# led: 01111 (01111 expected)
+# enables: 0 1 (1 0 expected)
+# ** Error: Error: s: 10010110,  output seg = 0010000 (0000010 expected)
+#    Time: 22000022 ps  Scope: testbench_top File: C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv Line: 69
+# led: 01111 (01111 expected)
+# enables: 0 1 (1 0 expected)
+# ** Error: Error: s: 10100001,  output seg = 0001000 (1111001 expected)
+#    Time: 30000022 ps  Scope: testbench_top File: C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv Line: 87
+# led: 01011 (01011 expected)
+# enables: 0 1 (1 0 expected)
+#          8 tests completed with          4 errors
+# ** Note: $stop    : C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv(94)
+#    Time: 32000022 ps  Iteration: 0  Instance: /testbench_top
+# Break in Module testbench_top at C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv line 94
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.testbench_top(fast)
+# Loading work.top(fast)
+# Loading ovi_ice40up.HSOSC(fast)
+# Loading work.selectDisplay(fast)
+# Loading work.switchSum(fast)
+# Loading work.sevenSegment(fast)
+run 40000000
+# ** Error: Error: s: 00001111,  output seg = 1000000 (0001110 expected)
+#    Time: 6000022 ps  Scope: testbench_top File: C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv Line: 33
+# led: 01111 (01111 expected)
+# enables: 0 1 (1 0 expected)
+# ** Error: Error: s: 11110000,  output seg = 0001110 (1000000 expected)
+#    Time: 14000022 ps  Scope: testbench_top File: C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv Line: 51
+# led: 01111 (01111 expected)
+# enables: 0 1 (1 0 expected)
+# ** Error: Error: s: 10010110,  output seg = 0010000 (0000010 expected)
+#    Time: 22000022 ps  Scope: testbench_top File: C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv Line: 69
+# led: 01111 (01111 expected)
+# enables: 0 1 (1 0 expected)
+# ** Error: Error: s: 10100001,  output seg = 0001000 (1111001 expected)
+#    Time: 30000022 ps  Scope: testbench_top File: C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv Line: 87
+# led: 01011 (01011 expected)
+# enables: 0 1 (1 0 expected)
+#          8 tests completed with          4 errors
+# ** Note: $stop    : C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv(94)
+#    Time: 32000022 ps  Iteration: 0  Instance: /testbench_top
+# Break in Module testbench_top at C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv line 94
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.testbench_top(fast)
+# Loading work.top(fast)
+# Loading ovi_ice40up.HSOSC(fast)
+# Loading work.selectDisplay(fast)
+# Loading work.switchSum(fast)
+# Loading work.sevenSegment(fast)
+run 40000000
+# ** Error: Error: s: 00001111,  output seg = 1000000 (0001110 expected)
+#    Time: 6000022 ps  Scope: testbench_top File: C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv Line: 33
+# led: 01111 (01111 expected)
+# enables: 0 1 (1 0 expected)
+# ** Error: Error: s: 11110000,  output seg = 0001110 (1000000 expected)
+#    Time: 14000022 ps  Scope: testbench_top File: C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv Line: 51
+# led: 01111 (01111 expected)
+# enables: 0 1 (1 0 expected)
+# ** Error: Error: s: 10010110,  output seg = 0010000 (0000010 expected)
+#    Time: 22000022 ps  Scope: testbench_top File: C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv Line: 69
+# led: 01111 (01111 expected)
+# enables: 0 1 (1 0 expected)
+# ** Error: Error: s: 10100001,  output seg = 0001000 (1111001 expected)
+#    Time: 30000022 ps  Scope: testbench_top File: C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv Line: 87
+# led: 01011 (01011 expected)
+# enables: 0 1 (1 0 expected)
+#          8 tests completed with          4 errors
+# ** Note: $stop    : C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv(94)
+#    Time: 32000022 ps  Iteration: 0  Instance: /testbench_top
+# Break in Module testbench_top at C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv line 94
+# End time: 23:14:01 on Sep 07,2025, Elapsed time: 0:18:29
+# Errors: 4, Warnings: 0
+# *** Summary *********************************************
+#     qrun: Errors:   0, Warnings:   0
+#     vlog: Errors:   0, Warnings:   0
+#     vopt: Errors:   0, Warnings:   2
+#   Totals: Errors:   0, Warnings:   2
+# vsim -L work -L pmi_work -L ovi_ice40up -lib qrun.out/work -wlf vsim.wlf -gui -do "view wave" -do "add wave /*" -do "run 100 ns" -statslog qrun.out/stats_log qrun_opt -suppress vsim-7033,vsim-8630,3009,3389 -appendlog -l qrun.log 
+# Start time: 23:16:26 on Sep 07,2025
+# Loading sv_std.std
+# Loading work.testbench_top(fast)
+# Loading work.top(fast)
+# Loading ovi_ice40up.HSOSC(fast)
+# Loading work.selectDisplay(fast)
+# Loading work.switchSum(fast)
+# Loading work.sevenSegment(fast)
+# view wave
+# .main_pane.wave.interior.cs.body.pw.wf
+# add wave /*
+# run 100 ns
+run 40000000
+#          8 tests completed with          0 errors
+# ** Note: $stop    : C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv(94)
+#    Time: 32000022 ps  Iteration: 0  Instance: /testbench_top
+# Break in Module testbench_top at C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv line 94
+# End time: 00:51:29 on Sep 08,2025, Elapsed time: 1:35:03
+# Errors: 0, Warnings: 0

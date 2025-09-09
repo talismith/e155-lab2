@@ -1,0 +1,1 @@
+C:/lscc/radiant/2024.2/questasim/win64/VisualizerRls/bin/viscom.exe -nolock -quiet -jmem_size 393216 work.switchSum -quiet -auto_acc_if_foreign -work work +acc -allow_unnamed -o _opt -id 1-089df44dbd81-68be4cb1-3d6-3374 +__design_bin_path+C:/Users/natasmith/Desktop/lab2_TS +__betafsm

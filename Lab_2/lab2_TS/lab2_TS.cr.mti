@@ -1,0 +1,43 @@
+C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/sevenSegment.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/sevenSegment.sv
+Questa Lattice OEM Edition-64 vlog 2024.2 Compiler 2024.05 May 20 2024
+-- Compiling module sevenSegment
+
+Top level modules:
+	sevenSegment
+
+} {} {}} C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_selectDisplay.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_selectDisplay.sv
+Questa Lattice OEM Edition-64 vlog 2024.2 Compiler 2024.05 May 20 2024
+-- Compiling module testbench_selectDisplay
+
+Top level modules:
+	testbench_selectDisplay
+
+} {} {}} C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_switchSum.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_switchSum.sv
+Questa Lattice OEM Edition-64 vlog 2024.2 Compiler 2024.05 May 20 2024
+-- Compiling module testbench_switchSum
+
+Top level modules:
+	testbench_switchSum
+
+} {} {}} C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/selectSwitches.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/selectSwitches.sv
+Questa Lattice OEM Edition-64 vlog 2024.2 Compiler 2024.05 May 20 2024
+-- Compiling module selectSwitches
+
+Top level modules:
+	selectSwitches
+
+} {} {}} C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_sevenSegment.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_sevenSegment.sv
+Questa Lattice OEM Edition-64 vlog 2024.2 Compiler 2024.05 May 20 2024
+-- Compiling module testbench_sevenSegment
+
+Top level modules:
+	testbench_sevenSegment
+
+} {} {}} C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/switchSum.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/switchSum.sv
+Questa Lattice OEM Edition-64 vlog 2024.2 Compiler 2024.05 May 20 2024
+-- Compiling module switchSum
+
+Top level modules:
+	switchSum
+
+} {} {}}

@@ -1,0 +1,38 @@
+---------------------------------------------------
+Report for cell top
+   Instance path: top
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  LUT4	         57        100.0
+                               LUTGATE	         31        100.0
+                                LUTCCU	         26        100.0
+                                 IOBUF	         23        100.0
+                                PFUREG	         26        100.0
+SUB MODULES
+                                  cell	      count    LUT4 Usage(%)
+                         selectDisplay	          1        73.7
+                          sevenSegment	          1        12.3
+                             switchSum	          1        12.3
+---------------------------------------------------
+Report for cell switchSum
+   Instance path: top/switchSum
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  LUT4	          7        12.3
+                               LUTGATE	          7        22.6
+---------------------------------------------------
+Report for cell sevenSegment
+   Instance path: top/sevenSegment
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  LUT4	          7        12.3
+                               LUTGATE	          7        22.6
+---------------------------------------------------
+Report for cell selectDisplay
+   Instance path: top/selectDisplay
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  LUT4	         42        73.7
+                               LUTGATE	         16        51.6
+                                LUTCCU	         26        100.0
+                                PFUREG	         26        100.0

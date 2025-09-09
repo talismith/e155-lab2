@@ -1,0 +1,4 @@
+testbench_top,/,C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv
+testbench_selectDisplay,/,C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_selectDisplay.sv
+testbench_sevenSegment,/,C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_sevenSegment.sv
+testbench_switchSum,/,C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_switchSum.sv

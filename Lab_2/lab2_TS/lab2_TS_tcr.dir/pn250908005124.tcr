@@ -1,0 +1,86 @@
+#Start recording tcl command: 9/7/2025 14:23:33
+#Project Location: C:/Users/natasmith/Desktop/lab2_TS; Project name: lab2_TS
+prj_open "C:/Users/natasmith/Desktop/lab2_TS/lab2_TS.rdf"
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_disable_source "C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/selectSwitches.sv"
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_remove_source "C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/selectSwitches.sv"
+prj_run Export -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run Export -impl impl_1
+prj_run Export -impl impl_1
+prj_run Export -impl impl_1
+prj_run Export -impl impl_1
+prj_run Export -impl impl_1
+prj_run Export -impl impl_1
+prj_run Export -impl impl_1
+prj_run Export -impl impl_1
+prj_run Export -impl impl_1
+prj_add_source "C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_selectDisplay.ldc"
+prj_remove_source "C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_selectDisplay.ldc"
+prj_add_source "C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_selectDisplay.sv"
+prj_disable_source "C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_selectDisplay.sv"
+prj_add_source "C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_switchSum.sv"
+prj_disable_source "C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_switchSum.sv"
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_add_source "C:/Users/natasmith/Desktop/lab2_TS/lab2tests_TS/lab2tests_TS.spf"
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_add_source "C:/Users/natasmith/Desktop/lab2_TS/pins.pdc"
+prj_enable_source "C:/Users/natasmith/Desktop/lab2_TS/pins.pdc"
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_add_source "C:/Users/natasmith/Desktop/lab2_TS/tests/tests.spf"
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_add_source "C:/Users/natasmith/Desktop/lab2_TS/tests/tests.spf"
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run Export -impl impl_1
+#Stop recording: 9/8/2025 00:51:24

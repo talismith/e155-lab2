@@ -1,0 +1,345 @@
+m255
+K4
+z2
+Z0 !s12c _opt
+Z1 !s99 nomlopt
+Z2 !s12c _opt2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+Z3 !s12c _opt1
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+!s11f vlog 2024.2 2024.05, May 20 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z4 dC:/lscc/radiant/2024.2/questasim/win64
+T_opt
+!s110 1757301938
+VX]Nhh97Mz4>;7Oad^_G2Q3
+04 9 4 work switchSum fast 0
+=1-089df44dbd81-68be4cb1-3d6-3374
+R1
+!s12f OEM25U1 
+Z5 !s12b OEM100
+Z6 !s124 OEM100
+Z7 !s135 nogc
+Z8 o-quiet -auto_acc_if_foreign -work work +acc
+Z9 tCvgOpt 0
+n@_opt
+Z10 OL;O;2024.2;79
+R4
+T_opt2
+!s110 1757301735
+VFIV^oaSONF2DdM6F^9Kz22
+04 23 4 work testbench_selectDisplay fast 0
+=24-089df44dbd81-68be4be6-39f-5a80
+R1
+!s12f OEM25U2 
+R5
+R6
+R7
+R8
+R9
+n@_opt2
+R10
+R4
+vselectDisplay
+2C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/selectDisplay.sv
+Z11 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z12 !s110 1757310773
+!i10b 1
+!s100 MGlRN6:M^`_Tj<BfI@GLZ1
+I8bQR;6P4Oj^WU?:dEBDAN3
+S1
+Z13 dC:/Users/natasmith/Desktop/lab2_TS
+w1757301724
+8C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/selectDisplay.sv
+FC:/Users/natasmith/Desktop/lab2_TS/source/impl_1/selectDisplay.sv
+!i122 385
+L0 4 25
+Z14 VDg1SIo80bB@j0V0VzS_@n1
+Z15 OL;L;2024.2;79
+r1
+!s85 0
+31
+!s108 1757310772.000000
+!s107 C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/selectDisplay.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/selectDisplay.sv|
+!i113 0
+Z16 o-work work -sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R9
+nselect@display
+vselectSwitches
+2C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/selectSwitches.sv
+R11
+R12
+!i10b 1
+!s100 jmhDTP=CP3=X5n=?65?913
+IN3Olgo1KZ1B4PRYXG96Yn3
+S1
+R13
+Z17 w1757279720
+8C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/selectSwitches.sv
+FC:/Users/natasmith/Desktop/lab2_TS/source/impl_1/selectSwitches.sv
+!i122 386
+L0 4 8
+R14
+R15
+r1
+!s85 0
+31
+Z18 !s108 1757310773.000000
+!s107 C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/selectSwitches.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/selectSwitches.sv|
+!i113 0
+R16
+R9
+nselect@switches
+vsevenSegment
+2C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/sevenSegment.sv
+R11
+R12
+!i10b 1
+!s100 M]W?;JPC^>A`:[gl=dkO;3
+ID3<I73OZSAEIX0XlMoOUN3
+S1
+R13
+R17
+8C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/sevenSegment.sv
+FC:/Users/natasmith/Desktop/lab2_TS/source/impl_1/sevenSegment.sv
+!i122 387
+L0 4 23
+R14
+R15
+r1
+!s85 0
+31
+R18
+!s107 C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/sevenSegment.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/sevenSegment.sv|
+!i113 0
+R16
+R9
+nseven@segment
+vswitchSum
+2C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/switchSum.sv
+R11
+R12
+!i10b 1
+!s100 j]hV9ZS@CBV[2Vf]5UcHO1
+IY__SG`kmd_@O4OzXE>R_b0
+S1
+R13
+w1757280518
+8C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/switchSum.sv
+FC:/Users/natasmith/Desktop/lab2_TS/source/impl_1/switchSum.sv
+!i122 388
+L0 5 5
+R14
+R15
+r1
+!s85 0
+31
+R18
+!s107 C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/switchSum.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/switchSum.sv|
+!i113 0
+R16
+R9
+nswitch@sum
+vtestbench_selectDisplay
+2C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_selectDisplay.sv
+R11
+R12
+!i10b 1
+!s100 =Yha[1fP7DD[7XK7EG>2h1
+Imf<7OdXi4c]2<=4DnmjeU2
+S1
+R13
+w1757310385
+8C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_selectDisplay.sv
+FC:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_selectDisplay.sv
+!i122 389
+L0 3 77
+R14
+R15
+r1
+!s85 0
+31
+R18
+!s107 C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_selectDisplay.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_selectDisplay.sv|
+!i113 0
+R16
+R9
+ntestbench_select@display
+vtestbench_sevenSegment
+2C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_sevenSegment.sv
+R11
+R12
+!i10b 1
+!s100 f3HD2@?2`?L6WhYD@CDIM3
+I_Gkz:S3i@ZC=?iEccCcH90
+S1
+R13
+w1757299886
+8C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_sevenSegment.sv
+FC:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_sevenSegment.sv
+!i122 390
+L0 4 58
+R14
+R15
+r1
+!s85 0
+31
+R18
+!s107 C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_sevenSegment.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_sevenSegment.sv|
+!i113 0
+R16
+R9
+ntestbench_seven@segment
+vtestbench_switchSum
+2C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_switchSum.sv
+R11
+R12
+!i10b 1
+!s100 QSO==YYTO?AeFVKZ6[K5=3
+IghQNZ:afM:czB12D6?_^B3
+S1
+R13
+w1757295954
+8C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_switchSum.sv
+FC:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_switchSum.sv
+!i122 391
+L0 3 58
+R14
+R15
+r1
+!s85 0
+31
+R18
+!s107 C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_switchSum.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_switchSum.sv|
+!i113 0
+R16
+R9
+ntestbench_switch@sum
+vtestbench_top
+2C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv
+R11
+R12
+!i10b 1
+!s100 QF:ohNbXl;Tb1TzA8GRRV2
+Im^E?gJ=7hU25b1[6=ZBSN3
+S1
+R13
+w1757310764
+8C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv
+FC:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv
+!i122 392
+L0 3 95
+R14
+R15
+r1
+!s85 0
+31
+R18
+!s107 C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/testbench_top.sv|
+!i113 0
+R16
+R9
+vtop
+2C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/top.sv
+R11
+R12
+!i10b 1
+!s100 h2Z6Je:dh^l^TRcC:5;iJ0
+Iho0mS=1<BCd9DIgM1^@<91
+S1
+R13
+w1757309191
+8C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/top.sv
+FC:/Users/natasmith/Desktop/lab2_TS/source/impl_1/top.sv
+!i122 393
+L0 6 15
+R14
+R15
+r1
+!s85 0
+31
+R18
+!s107 C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/top.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/natasmith/Desktop/lab2_TS/source/impl_1/top.sv|
+!i113 0
+R16
+R9
